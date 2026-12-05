@@ -2,6 +2,8 @@
 
 ![KahootAnswers Webpage](assets/kahootanswers.png)
 
+<p align="center"><a href="https://mc-marcocheng.github.io/KahootAnswers/"><img src="https://img.shields.io/badge/KahootAnswers-Page-6f42c1?style=for-the-badge" alt="KahootAnswers Page"></a></p>
+
 Enter a Kahoot website URL or quiz ID to display all questions and answers.
 
 ## Features

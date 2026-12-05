@@ -196,6 +196,10 @@ async function fetchWithTimeout(url) {
 async function fetchKahootJson(targetUrl) {
     const candidates = [
         {
+            url: `https://corsproxy.net/?url=${encodeURIComponent(targetUrl)}`,
+            unwrapAllOrigins: false,
+        },
+        {
             url: `https://api.cors.lol/?url=${encodeURIComponent(targetUrl)}`,
             unwrapAllOrigins: false,
         },
