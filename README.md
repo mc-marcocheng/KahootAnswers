@@ -1,5 +1,7 @@
 # KahootAnswers
 
+![KahootAnswers Webpage](assets/kahootanswers.png)
+
 Enter a Kahoot website URL or quiz ID to display all questions and answers.
 
 ## Features
